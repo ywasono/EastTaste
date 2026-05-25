@@ -9,6 +9,9 @@ import ReviewsSection from './components/ReviewsSection';
 import { getAdelaideTimeState } from './utils';
 import { AdelaideTimeState } from './types';
 import { PHONE_NUMBER, DISPLAY_PHONE, ADDRESS_STREET, ADDRESS_SUBURB } from './data';
+import heroImage from './assets/images/east_taste_hero_1779691617527.png';
+import specialImage from './assets/images/east_taste_special_1779691656556.png';
+import spreadImage from './assets/images/east_taste_spread_1779691637719.png';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<string>('home');
@@ -69,7 +72,7 @@ export default function App() {
               {/* Background generated image overlay */}
               <div className="absolute inset-0 z-0">
                 <img
-                  src="/src/assets/images/east_taste_hero_1779691617527.png"
+                  src={heroImage}
                   alt="East Taste Cafe Sizzling Wok"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover scale-102 transform filter brightness-[0.34] contrast-[1.05]"
@@ -210,7 +213,7 @@ export default function App() {
                   <div className="md:col-span-8 bg-zinc-900 border border-zinc-805/60 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group">
                     <div className="relative h-64 sm:h-72">
                       <img
-                        src="/src/assets/images/east_taste_special_1779691656556.png"
+                        src={specialImage}
                         alt="Signature Peking crispy Roasted Duck"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover group-hover:scale-101 transition duration-500"
@@ -264,7 +267,7 @@ export default function App() {
                     {/* Decorative spread picture bottom thumbnail */}
                     <div className="h-44 bg-zinc-950 relative overflow-hidden">
                       <img
-                        src="/src/assets/images/east_taste_spread_1779691637719.png"
+                        src={spreadImage}
                         alt="Shared Plates"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover opacity-75"
@@ -346,7 +349,7 @@ export default function App() {
                 <div className="bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden p-3 relative shadow-2xl">
                   <div className="aspect-[4/3] rounded-xl overflow-hidden bg-zinc-950 relative">
                     <img
-                      src="/src/assets/images/east_taste_spread_1779691637719.png"
+                      src={spreadImage}
                       alt="Chinese Fusion Shared feast spread"
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover filter brightness-90 shrink-0"
