@@ -1,0 +1,6 @@
+{
+  "name": "East Taste Cafe",
+  "description": "Experience fresh, bold, and authentic Chinese-fusion late-night dining at Adelaide's Gouger Street dining precinct.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
